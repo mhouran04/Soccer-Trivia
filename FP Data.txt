@@ -1,0 +1,22 @@
+"Porto", "Liverpool", "AC Milan", "Barcelona", "Manchester United", "Barcelona",
+            "Inter Milan", "Barcelona", "Chelsea", "Bayern Munich", "Real Madrid", "Barcelona",
+            "Real Madrid", "Real Madrid", "Real Madrid", "Liverpool", "Bayern Munich",
+            "Chelsea", "Real Madrid", "Manchester City"
+
+private String[] clubs = {"Inter Miami", "Al Nassr", "Liverpool", "Barcelona", "Real Madrid", "PSG", "Man City", "Bayern"};
+    private String[] leagues = {"MLS", "ROSHN", "Premier League", "La Liga", "La Liga", "Ligue 1", "Premier League", "Bundesliga"};
+    private String[] nationalities = {"Argentina", "Portugal", "Egypt", "Poland", "England", "France", "Portugal", "Germany"};
+    private String[] names = {"Messi", "Ronaldo", "Salah", "Lewandowski", "Bellingham", "Mbappe", "Dias", "Neuer"};
+
+
+private String[] winners = {
+        "Argentina", "France", "Germany", "Spain", "Italy", "Brazil", "France",
+        "Brazil", "Germany", "Argentina"
+    };
+
+
+private String[] winners = {
+            "Shevchenko", "Ronaldinho", "Cannavaro", "Kaka", "Ronaldo", "Messi", "Messi",
+            "Messi", "Messi", "Ronaldo", "Ronaldo", "Messi", "Ronaldo", "Ronaldo",
+            "Modric", "Messi", "Lewandowski", "Messi", "Benzema", "Messi"
+    };
